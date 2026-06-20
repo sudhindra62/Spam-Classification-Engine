@@ -1,0 +1,6 @@
+{
+  "name": "Spam Classifier Dashboard",
+  "description": "A full-stack, from-scratch Naive Bayes spam classification dashboard using Node.js, Express, and React",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
